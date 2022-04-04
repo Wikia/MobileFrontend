@@ -8,7 +8,6 @@
 let url;
 
 const
-	toggling = require( './toggling' ),
 	editor = require( './editor' ),
 	currentPageHTMLParser = require( '../mobile.startup/currentPageHTMLParser' )(),
 	mfUtil = require( '../mobile.startup/util' ),
@@ -139,5 +138,4 @@ if ( window.console && window.console.log && window.console.log.apply &&
 /* eslint-enable no-console */
 
 editor( currentPageHTMLParser, skin );
-toggling();
 fixLegacyParserImagesIfNeeded();
