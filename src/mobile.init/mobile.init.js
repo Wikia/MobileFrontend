@@ -8,6 +8,8 @@
 let url;
 
 const
+	// Fandom - start: SITE-2453 toggling is not loaded, Fandom handles section toggling itself
+	// Fandom - end
 	editor = require( './editor' ),
 	currentPageHTMLParser = require( '../mobile.startup/currentPageHTMLParser' )(),
 	mfUtil = require( '../mobile.startup/util' ),
@@ -138,4 +140,6 @@ if ( window.console && window.console.log && window.console.log.apply &&
 /* eslint-enable no-console */
 
 editor( currentPageHTMLParser, skin );
+// Fandom - start: SITE-2453 toggling() is not called, Fandom handles section toggling itself
+// Fandom - end
 fixLegacyParserImagesIfNeeded();
