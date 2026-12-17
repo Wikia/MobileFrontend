@@ -68,8 +68,8 @@ class MoveLeadParagraphTransform implements IMobileTransform {
 	private function identifyInfoboxElement( Element $section ): ?Element {
 		$infobox = DOMCompat::querySelector(
 			$section,
-			// Infoboxes are .infobox, and thumbnail images are .thumb
 			// Fandom - start: UXFCP-2809 a regular image (figure) is not an infobox, so do not move the lead paragraph above it
+			// Infoboxes are .infobox, and thumbnail images are .thumb
 			'.infobox, .thumb'
 			// Fandom - end
 		);
